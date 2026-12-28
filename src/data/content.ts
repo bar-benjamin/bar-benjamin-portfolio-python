@@ -13,10 +13,10 @@ export const contactBar = {
       link: "tel:+972559700592",
     },
     {
-      type: "resume",
-      label: "Download CV PDF",
-      icon: "/images/icon/cv-icon.svg",
-      link: "/Bar_Binyamin_CV_Python.pdf",
+      type: "website",
+      label: "github.com/bar-benjamin",
+      icon: "/images/icon/web-icon.svg",
+      link: "https://github.com/bar-benjamin",
     },
   ],
   socialItems: [
@@ -79,7 +79,6 @@ export const contactLinks = {
   socialLinks: [
     { title: "GitHub Profile", href: "https://github.com/bar-benjamin" },
     { title: "Featured E-Commerce Repo", href: "https://github.com/bar-benjamin/agentic-ecommerce-python" },
-    { title: "Direct CV (PDF)", href: "/Bar_Binyamin_CV_Python.pdf" },
   ],
   contactInfo: [
     { type: "email", label: "bar.benjamin123@gmail.com", link: "mailto:bar.benjamin123@gmail.com" },
