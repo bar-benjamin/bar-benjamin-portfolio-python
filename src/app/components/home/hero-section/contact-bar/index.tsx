@@ -10,27 +10,45 @@ const ContactBar = () => {
         <div className="container">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 py-6 md:py-7">
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-1.5 md:gap-5 lg:gap-11">
-              {contactBarData.contactItems.map((value, index) => (
-                <Link
-                  key={index}
-                  href={value?.link}
-                  target={value?.link.startsWith("http") || value?.link.endsWith(".pdf") ? "_blank" : undefined}
-                  rel={value?.link.startsWith("http") || value?.link.endsWith(".pdf") ? "noopener noreferrer" : undefined}
-                  className="flex items-center gap-2 lg:gap-4 text-sm md:text-base"
-                >
-                  <Image
-                    src={value?.icon}
-                    alt={value?.type}
-                    width={24}
-                    height={24}
-                    className="min-w-[24px] min-h-[24px]"
-                  />
+              {contactBarData.contactItems.map((value, index) => {
+                const isPdf = value?.link.endsWith(".pdf");
+                const content = (
+                  <>
+                    <Image
+                      src={value?.icon}
+                      alt={value?.type}
+                      width={24}
+                      height={24}
+                      className="min-w-[24px] min-h-[24px]"
+                    />
 
-                  <h6 className="text-sm md:text-base xl:text-xl hover:text-primary">
-                    {value?.label}
-                  </h6>
-                </Link>
-              ))}
+                    <h6 className="text-sm md:text-base xl:text-xl hover:text-primary">
+                      {value?.label}
+                    </h6>
+                  </>
+                );
+
+                return isPdf ? (
+                  <a
+                    key={index}
+                    href={value?.link}
+                    download
+                    className="flex items-center gap-2 lg:gap-4 text-sm md:text-base"
+                  >
+                    {content}
+                  </a>
+                ) : (
+                  <Link
+                    key={index}
+                    href={value?.link}
+                    target={value?.link.startsWith("http") ? "_blank" : undefined}
+                    rel={value?.link.startsWith("http") ? "noopener noreferrer" : undefined}
+                    className="flex items-center gap-2 lg:gap-4 text-sm md:text-base"
+                  >
+                    {content}
+                  </Link>
+                );
+              })}
             </div>
 
             <div className="flex items-center justify-center md:justify-end gap-4 md:gap-2.5">

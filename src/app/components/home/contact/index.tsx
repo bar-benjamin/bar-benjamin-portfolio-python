@@ -130,16 +130,27 @@ const Contact = () => {
             <div className="flex flex-col sm:flex-row md:flex-col justify-between gap-5 md:gap-20 items-center md:items-end">
               <div className="flex flex-wrap flex-row md:flex-col items-start md:items-end gap-4 md:gap-6">
                 {contactData.socialLinks.map((value, index) => {
+                  const isPdf = value?.href.endsWith(".pdf");
                   return (
                     <div key={index}>
-                      <Link
-                        href={value?.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-base sm:text-lg font-normal text-muted-foreground hover:text-primary"
-                      >
-                        {value?.title}
-                      </Link>
+                      {isPdf ? (
+                        <a
+                          href={value?.href}
+                          download
+                          className="text-base sm:text-lg font-normal text-muted-foreground hover:text-primary"
+                        >
+                          {value?.title}
+                        </a>
+                      ) : (
+                        <Link
+                          href={value?.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-base sm:text-lg font-normal text-muted-foreground hover:text-primary"
+                        >
+                          {value?.title}
+                        </Link>
+                      )}
                     </div>
                   );
                 })}

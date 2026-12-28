@@ -1,11 +1,17 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
+import { resumePdf } from "@/data/content";
 import Logo from "../logo";
 
 const Header = () => {
   const handleDownloadPDF = () => {
-    window.print();
+    const link = document.createElement("a");
+    link.href = resumePdf.path;
+    link.download = resumePdf.filename;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
   return (
     <header className="navbar top-0 left-0 z-999 w-full absolute">
