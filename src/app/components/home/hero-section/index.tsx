@@ -22,7 +22,7 @@ const HeroSection = () => {
               <h1>AI & Python Engineer</h1>
             </div>
             <p className="text-muted-foreground font-normal max-w-md xl:max-w-xl">
-              I build AI-native backend services, FastAPI microservices, and ETL data pipelines with Python, LangGraph, LangChain, and RAG — powering real production applications at scale.
+              I build AI-native backend services, FastAPI microservices, and ETL data pipelines with Python, LangChain, and RAG, running in production.
             </p>
           </div>
           <Image

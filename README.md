@@ -2,7 +2,7 @@
 
 Personal portfolio & résumé website built with **Next.js 16 (App Router, static export)**, **React 19**, **TypeScript**, **Tailwind CSS v4**, and **shadcn (`base-ui`)**.
 
-- **Featured Project Repository:** [https://github.com/bar-benjamin/agentic-ecommerce-python](https://github.com/bar-benjamin/agentic-ecommerce-python)
+- **Featured Project Repository:** [https://github.com/bar-benjamin/ecommerce-platform-python](https://github.com/bar-benjamin/ecommerce-platform-python)
 - **Tailored CV PDF:** `public/Bar_Binyamin_CV_Python.pdf`
 
 ## Run Locally

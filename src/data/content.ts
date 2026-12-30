@@ -58,7 +58,7 @@ export const educationData = {
     "rating": 5
   },
   {
-    "name": "LangGraph / RAG",
+    "name": "RAG / LangChain",
     "icon": "/images/home/education-skill/skill-3.svg",
     "rating": 5
   },
@@ -83,7 +83,7 @@ export const educationData = {
 export const contactLinks = {
   socialLinks: [
     { title: "GitHub Profile", href: "https://github.com/bar-benjamin" },
-    { title: "Featured E-Commerce Repo", href: "https://github.com/bar-benjamin/agentic-ecommerce-python" },
+    { title: "Featured E-Commerce Repo", href: "https://github.com/bar-benjamin/ecommerce-platform-python" },
     { title: "Direct CV (PDF)", href: "/Bar_Binyamin_CV_Python.pdf" },
   ],
   contactInfo: [
@@ -95,28 +95,23 @@ export const contactLinks = {
 export const workData = [
   {
     "image": "/images/work/work-img-1.jpg",
-    "title": "01 / Agentic E-Commerce Microservices Platform",
+    "title": "01 / E-Commerce Microservices Platform",
     "client": "Featured Architecture \u00b7 GitHub",
-    "description": "Built eight FastAPI microservices using async HTTPX and RabbitMQ (aio-pika) for event-driven order/payment workflows, MongoDB (Motor) persistence, Redis caching, JWT API Gateway with rate limiting, and a LangGraph + LangChain shopping agent with agentic RAG. The agent searches products, reviews, and store policies by meaning in Qdrant, cites its sources, manages carts, and places orders only after the shopper confirms. Search puts the right item in the top 5 for 93% of 54 test questions written for the project.",
+    "description": "Five FastAPI services with a checkout saga over RabbitMQ, a transactional outbox and inbox, PostgreSQL and MongoDB, Redis caching, and Traefik in front. Orders survive crashes and repeated messages, and the tests run 50 parallel buyers for 10 items without overselling. Payments are simulated. I designed the architecture and implemented it with AI assistance.",
     "tags": [
-      "LLMs",
-      "GenAI",
-      "AI Agents",
-      "RAG",
-      "Prompt Engineering",
-      "Embeddings",
-      "Vector DBs (Qdrant)",
       "Python",
       "FastAPI",
-      "LangGraph",
-      "LangChain",
+      "asyncpg",
+      "PostgreSQL",
       "MongoDB",
       "RabbitMQ",
       "Redis",
+      "Traefik",
+      "pytest",
       "Docker Compose"
     ],
-    "slug": "agentic-ecommerce-platform",
-    "link": "https://github.com/bar-benjamin/agentic-ecommerce-python"
+    "slug": "ecommerce-platform",
+    "link": "https://github.com/bar-benjamin/ecommerce-platform-python"
   },
   {
     "image": "/images/work/work-img-2.jpg",
