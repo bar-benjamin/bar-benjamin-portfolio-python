@@ -34,7 +34,7 @@ const AboutMe = () => {
               </div>
 
               <div className="w-full lg:max-w-2xl flex-1">
-                <p>AI-native backend engineer specializing in Python, FastAPI microservices, distributed data platforms, and applied LLM agents. Experienced in taking event-driven systems and RAG workflows from design to production using LangGraph, LangChain, MongoDB, RabbitMQ, Redis, AWS, and Docker.</p>
+                <p>AI-native backend engineer specializing in Python, FastAPI microservices, distributed data platforms, and applied LLM agents. Experienced in taking event-driven systems and RAG workflows from design to production using LangGraph, LangChain, embeddings, vector databases, MongoDB, RabbitMQ, Redis, AWS, and Docker.</p>
 
                 <div className="grid grid-cols-3 py-10 xl:py-16 gap-5 border-b border-gray-300">
                   {[
