@@ -58,7 +58,7 @@ export const educationData = {
     "rating": 5
   },
   {
-    "name": "LangGraph / AI",
+    "name": "LangGraph / RAG",
     "icon": "/images/home/education-skill/skill-3.svg",
     "rating": 5
   },
@@ -97,8 +97,15 @@ export const workData = [
     "image": "/images/work/work-img-1.jpg",
     "title": "01 / Agentic E-Commerce Microservices Platform",
     "client": "Featured Architecture \u00b7 GitHub",
-    "description": "Built eight FastAPI microservices using async HTTPX and RabbitMQ (aio-pika) for event-driven order/payment workflows, MongoDB (Motor) persistence, Redis caching, JWT API Gateway with rate limiting, and a LangGraph + LangChain shopping agent that searches products, manages carts, and places orders with confirmation before checkout.",
+    "description": "Built eight FastAPI microservices using async HTTPX and RabbitMQ (aio-pika) for event-driven order/payment workflows, MongoDB (Motor) persistence, Redis caching, JWT API Gateway with rate limiting, and a LangGraph + LangChain shopping agent with agentic RAG. The agent searches products, reviews, and store policies by meaning in Qdrant, cites its sources, manages carts, and places orders only after the shopper confirms. Search puts the right item in the top 5 for 93% of 54 test questions written for the project.",
     "tags": [
+      "LLMs",
+      "GenAI",
+      "AI Agents",
+      "RAG",
+      "Prompt Engineering",
+      "Embeddings",
+      "Vector DBs (Qdrant)",
       "Python",
       "FastAPI",
       "LangGraph",
