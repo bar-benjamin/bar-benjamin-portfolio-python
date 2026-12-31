@@ -36,12 +36,12 @@ export const contactBar = {
 export const educationData = {
   education: [
     {
-      title: "The Open University of Israel — 2023–2026",
+      title: "The Open University of Israel - 2023-2026",
       description:
         "B.Sc. in Computer Science with a focus on distributed systems, algorithms, databases, and software engineering.",
     },
     {
-      title: "The Open University ICPC — 3rd Place",
+      title: "The Open University ICPC - 3rd Place",
       description:
         "Placed 3rd out of 30 teams in a competitive programming contest, solving algorithmic challenges under strict time limits.",
     },
