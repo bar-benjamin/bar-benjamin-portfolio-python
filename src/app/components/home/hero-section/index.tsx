@@ -5,7 +5,7 @@ const HeroSection = () => {
     <section className="relative hero-section overflow-hidden pt-35 md:pt-40 pb-12 lg:pb-30 xl:pt-52">
       <div className="container">
         <div className="lg:flex grid grid-cols-1 sm:grid-cols-2 gap-7 md:gap-4 items-center">
-          <div className="flex flex-col gap-4 md:gap-7 max-w-2xl">
+          <div className="flex flex-col gap-4 md:gap-7 max-w-2xl lg:w-[46%]">
             <div>
               <div className="flex items-center gap-6">
                 <h1 className="xl:text-6xl 2xl:text-6xl">I&apos;m Bar</h1>
