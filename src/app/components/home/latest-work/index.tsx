@@ -14,7 +14,7 @@ const LatestWork = () => {
               <h2>Latest Works</h2>
               <p className="text-xl text-primary">( 04 )</p>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-8 xl:gap-y-12">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-8 xl:gap-y-12">
               {workData.map((value, index) => {
                 return (
                   <div
@@ -69,7 +69,7 @@ const LatestWork = () => {
                           rel="noopener noreferrer"
                           className="hover:text-primary transition-colors"
                         >
-                          <h5>{value?.title}</h5>
+                          <h5 className="lg:text-lg xl:text-xl">{value?.title}</h5>
                         </Link>
                         <Link
                           href={value?.link}

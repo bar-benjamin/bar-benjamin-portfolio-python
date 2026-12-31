@@ -63,12 +63,12 @@ export const educationData = {
     "rating": 5
   },
   {
-    "name": "MongoDB",
+    "name": "PostgreSQL",
     "icon": "/images/home/education-skill/skill-4.svg",
     "rating": 5
   },
   {
-    "name": "RabbitMQ / Redis",
+    "name": "Kafka / Redis",
     "icon": "/images/home/education-skill/skill-5.svg",
     "rating": 4
   },
@@ -83,7 +83,6 @@ export const educationData = {
 export const contactLinks = {
   socialLinks: [
     { title: "GitHub Profile", href: "https://github.com/bar-benjamin" },
-    { title: "Featured E-Commerce Repo", href: "https://github.com/bar-benjamin/ecommerce-platform-python" },
     { title: "Direct CV (PDF)", href: "/Bar_Binyamin_CV_Python.pdf" },
   ],
   contactInfo: [
@@ -94,79 +93,54 @@ export const contactLinks = {
 
 export const workData = [
   {
-    "image": "/images/work/work-img-1.jpg",
-    "title": "01 / E-Commerce Microservices Platform",
-    "client": "Featured Architecture \u00b7 GitHub",
-    "description": "Five FastAPI services with a checkout saga over RabbitMQ, a transactional outbox and inbox, PostgreSQL and MongoDB, Redis caching, and Traefik in front. Orders survive crashes and repeated messages, and the tests run 50 parallel buyers for 10 items without overselling. Payments are simulated. I designed the architecture and implemented it with AI assistance.",
-    "tags": [
-      "Python",
-      "FastAPI",
-      "asyncpg",
-      "PostgreSQL",
-      "MongoDB",
-      "RabbitMQ",
-      "Redis",
-      "Traefik",
-      "pytest",
-      "Docker Compose"
-    ],
-    "slug": "ecommerce-platform",
-    "link": "https://github.com/bar-benjamin/ecommerce-platform-python"
-  },
-  {
     "image": "/images/work/work-img-2.jpg",
-    "title": "02 / Motion Clip Discovery",
-    "client": "Data & Analytics \u00b7 GitHub",
-    "description": "Finds recorded-drive clips by ego motion. Python/NumPy ETL turns 1B vehicle-location point clouds into a DuckDB SQL catalog with a Streamlit + Plotly dashboard.",
+    "title": "01 / Motion Clip Discovery",
+    "client": "Data & Analytics · GitHub",
+    "description": "Python/NumPy ETL turns dense vehicle-location point clouds into a DuckDB SQL catalog with a Streamlit and Plotly dashboard. The default run processes 1 billion synthetic points across 1,000 frame records, with automated tests run by GitHub Actions.",
     "tags": [
       "Python",
       "NumPy",
+      "SQL",
       "DuckDB",
       "Streamlit",
-      "Plotly"
+      "Plotly",
+      "pytest"
     ],
     "slug": "motion-clip-discovery",
     "link": "https://github.com/bar-benjamin/motion_clip_discovery"
   },
   {
-    "image": "/images/work/work-img-3.jpg",
-    "title": "03 / Minimax Game",
-    "client": "Systems & Algorithms \u00b7 GitHub",
-    "description": "Multiplayer turn-based strategy game implemented in C/C++ and Python with TCP networking and multithreading.",
+    "image": "/images/work/work-img-6.jpg",
+    "title": "02 / Image Matching Challenge",
+    "client": "Computer Vision · GitHub",
+    "description": "Matches photos of one scene from different viewpoints by combining three pretrained deep learning models (LoFTR, SuperGlue, QuadTree Attention). Filters false matches with MAGSAC and scores camera pose against ground truth with mean average accuracy.",
     "tags": [
-      "C/C++",
       "Python",
-      "TCP",
-      "Multithreading"
+      "PyTorch",
+      "OpenCV",
+      "NumPy",
+      "pandas",
+      "Jupyter"
     ],
-    "slug": "minimax-game",
-    "link": "https://github.com/bar-benjamin/minimax-game"
+    "slug": "image-matching-challenge",
+    "link": "https://github.com/bar-benjamin/Image-Matching-Challenge"
   },
   {
     "image": "/images/work/work-img-4.jpg",
-    "title": "04 / IoT Infrastructure",
-    "client": "Backend Infrastructure \u00b7 GitHub",
-    "description": "Multithreaded backend infrastructure system for companies to monitor and manage connected IoT devices and product telemetry.",
+    "title": "03 / IoT Infrastructure",
+    "client": "Backend Infrastructure · GitHub",
+    "description": "Companies register products and IoT devices in MySQL, and devices send time-stamped updates to MongoDB. Includes a RabbitMQ notification service, database health checks, and a Python watchdog that restarts the server.",
     "tags": [
       "Java",
       "Dropwizard",
-      "Multithreading",
-      "Backend"
+      "MySQL",
+      "MongoDB",
+      "RabbitMQ",
+      "Docker",
+      "GitHub Actions",
+      "Python"
     ],
     "slug": "iot-infrastructure",
     "link": "https://github.com/bar-benjamin/IoT-Infrastructure-Backend"
-  },
-  {
-    "image": "/images/work/work-img-5.jpg",
-    "title": "05 / YouTube Clone",
-    "client": "Full-Stack Platform \u00b7 GitHub",
-    "description": "Full-stack video-sharing platform modeled on YouTube's architecture with media uploads, feeds, and user channels.",
-    "tags": [
-      "React",
-      "Node.js",
-      "MongoDB"
-    ],
-    "slug": "youtube-clone",
-    "link": "https://github.com/bar-benjamin/youtube-clone"
   }
 ];

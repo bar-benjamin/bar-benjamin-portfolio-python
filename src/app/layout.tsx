@@ -11,7 +11,7 @@ const bricolageGrotesque = Bricolage_Grotesque({
 
 export const metadata: Metadata = {
   title: "Bar Binyamin | Python, FastAPI & AI Agents Engineer",
-  description: "Bar Binyamin \u2014 AI-Native Backend Engineer specializing in Python, FastAPI, RAG, AI agents, PostgreSQL, MongoDB, RabbitMQ, Redis, and cloud systems.",
+  description: "Bar Binyamin, AI-Native Backend Engineer working with Python, FastAPI, RAG, AI agents, PostgreSQL, Kafka, Redis and cloud systems.",
 };
 
 export default function RootLayout({

@@ -34,13 +34,13 @@ const AboutMe = () => {
               </div>
 
               <div className="w-full lg:max-w-2xl flex-1">
-                <p>AI-native backend engineer specializing in Python, FastAPI microservices, distributed data platforms, and applied LLM agents. Experienced in taking event-driven systems and RAG workflows from design to production using LangChain, embeddings, pgvector, PostgreSQL, MongoDB, RabbitMQ, Redis, AWS, and Docker.</p>
+                <p>Python backend and AI engineer building FastAPI microservices, ETL pipelines, RAG workflows and AI agents in production at Elbit Systems. Previously built microservices at JFrog. B.Sc. in Computer Science, and 3rd place out of 30 teams in an ICPC programming contest.</p>
 
                 <div className="grid grid-cols-3 py-10 xl:py-16 gap-5 border-b border-gray-300">
                   {[
-                    { count: "80K+", label: "Daily ETL records" },
-                    { count: "30K+", label: "Daily API requests" },
-                    { count: "25%", label: "LLM accuracy & token gain" },
+                    { count: "33%", label: "Less LLM token usage" },
+                    { count: "25%", label: "Faster data ingestion" },
+                    { count: "700+", label: "Internal API users" },
                   ].map((item, i) => (
                     <div key={i}>
                       <h3>{item.count}</h3>

@@ -8,7 +8,7 @@ const ExperienceSec = () => {
       company: "Elbit Systems",
       type: "Fulltime",
       description:
-        "Build cloud services and ETL pipelines processing ~80K daily records (cutting runtime and reducing sync failures by 33%). Develop FastAPI microservices handling 30K+ daily requests and implement RAG workflows and AI agents improving answer accuracy and token usage by 25%.",
+        "Develop FastAPI microservices and REST APIs, shipping backend features end-to-end with other engineers. Developed ETL pipelines that validate, normalize and load REST API data into vector databases, cutting ingestion time by 25%. Reduced LLM token usage by 33% and improved answer accuracy across RAG and AI agent services with structured data catalogs, comparison-ready indexing schemas and leaner system prompts.",
     },
     {
       year: "2023 - 2024",
@@ -16,7 +16,7 @@ const ExperienceSec = () => {
       company: "JFrog",
       type: "Fulltime",
       description:
-        "Built a centralized engineering knowledge platform that cut open support tickets by 18%, optimized database queries to reduce response times by 20%, and designed a JWT-authenticated REST API serving 700+ users deployed to GCP App Engine via GitHub Actions.",
+        "Cut open support tickets by 18% with a platform that centralized engineering knowledge. Designed a REST API with JWT authentication for 700+ internal users, and reduced response times by 20% by optimizing database queries. Deployed services to GCP App Engine with GitHub Actions, using test-driven development in a six-person engineering team.",
     },
   ];
 
