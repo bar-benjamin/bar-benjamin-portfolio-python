@@ -1,6 +1,6 @@
 export const resumePdf = {
-  path: "/Bar_Binyamin_CV_Python.pdf",
-  filename: "Bar_Binyamin_CV_Python.pdf",
+  path: "/Bar_Binyamin_CV.pdf",
+  filename: "Bar_Binyamin_CV.pdf",
 };
 
 export const contactBar = {
@@ -21,7 +21,7 @@ export const contactBar = {
       type: "resume",
       label: "Download CV PDF",
       icon: "/images/icon/cv-icon.svg",
-      link: "/Bar_Binyamin_CV_Python.pdf",
+      link: "/Bar_Binyamin_CV.pdf",
     },
   ],
   socialItems: [
@@ -83,7 +83,7 @@ export const educationData = {
 export const contactLinks = {
   socialLinks: [
     { title: "GitHub Profile", href: "https://github.com/bar-benjamin" },
-    { title: "Direct CV (PDF)", href: "/Bar_Binyamin_CV_Python.pdf" },
+    { title: "Direct CV (PDF)", href: "/Bar_Binyamin_CV.pdf" },
   ],
   contactInfo: [
     { type: "email", label: "bar.benjamin123@gmail.com", link: "mailto:bar.benjamin123@gmail.com" },
