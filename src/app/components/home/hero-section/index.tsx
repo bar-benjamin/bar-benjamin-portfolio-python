@@ -8,7 +8,7 @@ const HeroSection = () => {
           <div className="flex flex-col gap-4 md:gap-7 max-w-2xl">
             <div>
               <div className="flex items-center gap-6">
-                <h1>I&apos;m Bar</h1>
+                <h1 className="xl:text-6xl 2xl:text-6xl">I&apos;m Bar</h1>
                 <div className="wave">
                   <Image
                     src={"/images/home/banner/wave-icon.svg"}
@@ -19,7 +19,7 @@ const HeroSection = () => {
                   />
                 </div>
               </div>
-              <h1>AI-Native Backend Engineer</h1>
+              <h1 className="xl:text-6xl 2xl:text-6xl">AI-Native Backend Engineer</h1>
             </div>
             <p className="text-muted-foreground font-normal max-w-md xl:max-w-xl">
               I build backend microservices, ETL data pipelines, RAG workflows and AI agents that run in production.
