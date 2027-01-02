@@ -3,29 +3,38 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import type { ChangeEvent } from "react";
 import { contactLinks as contactData } from "@/data/content";
+import { buildContactEmail } from "@/lib/contact-email";
 
 const Contact = () => {
   const [submitted, setSubmitted] = useState(false);
+  const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
   const [formData, setFormData] = useState({
     name: "",
     number: "",
     email: "",
     message: "",
   });
+  const email = buildContactEmail(formData);
 
-  const reset = () => {
-    setFormData({ name: "", number: "", email: "", message: "" });
-  };
-
+  // The site has no mail server: the visitor sends the message from their own
+  // email app. The fields stay filled in, since we can't tell if the app opened.
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSubmitted(true);
-    reset();
+    setCopyState("idle");
+    window.location.assign(email.mailtoUrl);
+  };
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(email.body);
+      setCopyState("copied");
+    } catch {
+      setCopyState("failed");
+    }
   };
   const handleChange = (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
@@ -33,6 +42,7 @@ const Contact = () => {
       ...prevData,
       [name]: value,
     }));
+    setCopyState("idle");
   };
 
   return (
@@ -103,18 +113,40 @@ const Contact = () => {
                     rows={2}
                   />
                 </div>
-                {submitted && (
-                  <div className="flex items-center gap-2">
-                    <Image
-                      src={"/images/icon/success-icon.svg"}
-                      alt="success-icon"
-                      width={30}
-                      height={30}
-                    />
-                    <p className="text-muted-foreground">
-                      Thanks for reaching out! You can also email me directly at bar.benjamin123@gmail.com.
+                {submitted ? (
+                  <div role="status" className="flex flex-col gap-3 text-muted-foreground">
+                    <p>
+                      Your email app should open with this message ready. It reaches me once you press Send there.
                     </p>
+                    <p>
+                      Nothing opened?{" "}
+                      <a
+                        href={email.gmailUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-primary underline underline-offset-4"
+                      >
+                        Open it in Gmail
+                      </a>
+                      , or{" "}
+                      <button
+                        type="button"
+                        onClick={handleCopy}
+                        className="text-primary underline underline-offset-4 cursor-pointer"
+                      >
+                        copy the message
+                      </button>{" "}
+                      and send it to <span className="text-black break-all">{email.to}</span>.
+                    </p>
+                    {copyState === "copied" && <p>Message copied.</p>}
+                    {copyState === "failed" && (
+                      <p>Copying didn&apos;t work in this browser. Your text is still in the form above.</p>
+                    )}
                   </div>
+                ) : (
+                  <p className="text-muted-foreground">
+                    This opens your email app with the message filled in, ready for you to send.
+                  </p>
                 )}
                 <Button
                   variant="outline"
@@ -122,7 +154,7 @@ const Contact = () => {
                   className="relative overflow-hidden cursor-pointer w-fit h-full py-2 sm:py-3 md:py-5 px-4 sm:px-5 md:px-7 border border-primary rounded-full group"
                 >
                   <span className="relative z-10 text-xl font-medium text-primary group-hover:text-white transition-colors duration-300">
-                    Send Now
+                    Continue in Email
                   </span>
                 </Button>
               </div>
