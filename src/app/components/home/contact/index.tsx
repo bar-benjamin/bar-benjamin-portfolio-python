@@ -136,7 +136,7 @@ const Contact = () => {
                       >
                         copy the message
                       </button>{" "}
-                      and send it to <span className="text-black break-all">{email.to}</span>.
+                      and send it to <span className="text-black inline-block max-w-full">{email.to}</span>.
                     </p>
                     {copyState === "copied" && <p>Message copied.</p>}
                     {copyState === "failed" && (
